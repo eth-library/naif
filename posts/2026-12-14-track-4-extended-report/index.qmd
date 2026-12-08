@@ -1,0 +1,55 @@
+---
+title: 'NAIF Track 4 extended report: enhancement of academic data'
+subtitle: Four initiatives to improve organisational, authorship, funding and Open Access metadata
+date: '2026-12-14'
+lang: en-UK
+author:
+- name: Dr Moritz Mähr
+  orcid: 0000-0002-1367-1618
+  affiliation: ETH Library, ETH Zurich
+- name: Dr Efrain Ochoa
+  orcid: 0000-0002-5565-0954
+  affiliation: University of Fribourg
+description: The extended Track 4 report documents how domain experts identified shared problems in academic metadata and developed practical recommendations for organisations, researchers, funding and Open Access.
+other-links:
+- text: 'Related post: NAIF final report'
+  href: ../../posts/2026-12-14-naif-final-report/
+- text: 'Related post: Track 4 workshop in Bern'
+  href: ../../posts/2026-06-29-track-4-workshop-bern/
+categories:
+- Track 4
+tags:
+- Metadata quality
+- Interoperability
+- Persistent identifiers
+proofread: false
+image: images/track-4-workshop-slides-zenodo.png
+image-alt: Screenshot of the Zenodo record for the slides of NAIF Track 4 Workshop 2 on improving academic metadata for Swiss repositories and institutions
+image-caption: 'Zenodo record of the slides of NAIF Track 4 Workshop #2, 8 December 2025. Screenshot captured on 2026-12-08. Source: https://doi.org/10.5281/zenodo.18709342. Rights: Mähr, Bouton, Sicot and Rodrigues de Matos (2025), CC BY 4.0.'
+toc: true
+draft: true
+---
+
+<!-- TODO: Confirm publication date, title and author metadata. -->
+<!-- TODO: Link the extended Track 4 report, DOI 10.5281/zenodo.24137681 (reserved, not yet live on 2026-12-08), and add the Zotero reference. -->
+<!-- TODO: Consider a screenshot of the published report record once it is live. -->
+
+## Why it matters
+
+TBD
+
+## What we did
+
+TBD
+
+## What we found
+
+TBD
+
+## What's next
+
+TBD
+
+## What to reuse
+
+TBD

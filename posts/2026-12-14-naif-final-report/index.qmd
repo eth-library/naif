@@ -1,0 +1,153 @@
+---
+title: 'NAIF final report: towards connected Swiss research information'
+subtitle: Findings and recommendations for continued national coordination
+date: '2026-12-14'
+lang: en-UK
+author:
+- name: Dr David Johann
+  orcid: 0000-0002-8970-9686
+  affiliation: ETH Library, ETH Zurich
+- name: Dr Moritz Mähr
+  orcid: 0000-0002-1367-1618
+  affiliation: ETH Library, ETH Zurich
+description: The NAIF final report brings together findings from four tracks and outlines how Switzerland can strengthen its existing repositories, improve metadata quality and support responsible research assessment through national coordination.
+categories:
+- General
+tags:
+- Interoperability
+- Metadata quality
+- Responsible research assessment
+proofread: false
+other-links:
+- text: 'Related post: NAIF Track 4 extended report'
+  href: ../../posts/2026-12-14-track-4-extended-report/
+image: /images/logos/all-logos.jpg
+image-alt: Logos of the eight NAIF partner institutions and swissuniversities
+image-caption: 'NAIF partner institutions and swissuniversities. Source: NAIF website. Rights: trademarks of the respective institutions.'
+toc: true
+draft: true
+---
+
+<!-- TODO: Link both mentions of "NAIF Final Report" to its DOI once it is known. The pre-commit link check rejects unresolved DOIs. -->
+
+## Why it matters
+
+The NAIF Final Report is now available. NAIF – National Approach for Interoperable repositories and Findable research results – examines how Switzerland can increase the visibility of its research outputs, strengthen the evidence base for monitoring and steering Swiss research, particularly Open Access, and advance the responsible use of indicators in research assessment in line with DORA and CoARA.
+
+Most Swiss higher education institutions (HEIs) maintain repositories containing a substantial part of their research output. Differences in coverage and metadata completeness, however, limit the possibilities for evaluating, analysing and monitoring Swiss research at the national level. NAIF examined common standards, repository interoperability, national coordination and the quality of academic metadata. The project carried out conceptual work and selected proof-of-concept activities; it did not implement a national research information infrastructure.
+
+## What we did
+
+NAIF began in July 2025 and officially ends on 31 January 2027. Eight institutions initiated and financed the project: ETH Library (ETH Zurich, lead), EPFL, the University of Zurich (including CHESS), the University of Fribourg, the University of Neuchâtel, the University of St. Gallen, ZHAW Zurich University of Applied Sciences and St. Gallen University of Teacher Education (PHSG). swissuniversities provided co-funding through the Programme Open Science II.
+
+NAIF built on two earlier projects: Towards Open Bibliometric Indicators (TOBI), which examined the completeness and quality of open bibliometric data, and Swiss Year of Scientometrics (SYoS), which brought together specialists in research evaluation and bibliometrics. NAIF addressed the gaps identified in this earlier work through four coordinated tracks.
+
+## What we found
+
+### Track 1: responsible use of quantitative indicators
+
+Track 1 investigated the purposes for which Swiss HEIs use quantitative scientometric indicators (QSI), the relevance of different indicators and the extent to which their responsible use is embedded in institutional practices. The findings draw on a literature review, a questionnaire and interviews with staff at 13 HEIs, and workshops.
+
+Staff responses indicate that QSI are used at all 13 participating institutions. Monitoring, self-assessment and reporting were each mentioned by nine institutions, while evaluation of research units and professorial appointments were each mentioned by eight. Two institutions reported using QSI for funding decisions and two for decisions concerning academic careers. Indicators based on publications, citations and Open Access are relevant to the participating institutions; altmetrics and indicators relating to the UN Sustainable Development Goals are less established. Practices vary between disciplines and institutions.
+
+Although many institutions have committed to DORA and CoARA, practical implementation remains uneven. Staff at seven HEIs reported that their institution had signed an international declaration or regulation, while staff at only two reported concrete implementation measures, such as institutional guidelines or use of the SCOPE framework. Eight of the 13 HEIs attached importance to guidance on openness and responsible use, and seven welcomed a handbook or collection of indicators.
+
+The findings point towards practical, context-specific guidance rather than a uniform set of indicators. Quantitative evidence should complement expert judgement, take disciplinary differences into account and be based on transparent, verifiable data. The interviews and workshops identified opportunities for sharing expertise, technical resources and data curation.
+
+The 13 HEIs were deliberately selected. The findings provide insight into the participating institutions but are not representative of Swiss HEIs as a whole, nor do the responses constitute official institutional statements.
+
+<!-- TODO (on 2027-01-11): Add a link to the Track 1 post (../2027-01-11-track-1-extended-report/) here and in other-links. -->
+
+### Track 2: national scenarios for Switzerland
+
+Track 2 examined national approaches to open research information in Denmark, the Netherlands and Finland, comparing governance, funding, sustainability and technical infrastructures. The workshop *From Policy to Practice: Building a National Open Research Information Framework in Switzerland* on 5 November 2025 brought together experts from the three countries and around 60 Swiss participants.
+
+The Danish experience highlighted institutional cooperation and shared ownership. The Netherlands demonstrated how universities agreed on a common approach to implementing secondary publication rights while retaining responsibility for local workflows. In Finland, Research.fi developed from a specific administrative use case – publication data for the higher education funding model – and expanded on the basis of common data models and sustained public ownership.
+
+The comparison identified clear governance, shared standards, institutional commitment and concrete use cases as central conditions for national coordination. For Switzerland, Track 2 considers three scenarios: maintaining the current decentralised landscape, establishing a federated national services layer and developing a broader national open research information framework. The federated approach emerged as a promising direction, building on existing institutional repositories. No scenario has been formally adopted.
+
+A SLiNER workshop on 25 March 2026 with representatives of around 20 libraries showed broad agreement with NAIF's objectives and interest in a strategic coordination role for SLiNER. A formal mandate and sustainable resourcing remain open. Subsequent discussions led to the PrePilot concept, developed jointly with Track 3 to establish an empirical basis for future decisions about metadata aggregation.
+
+### Track 3: survey of Swiss repositories
+
+Track 3 conducted a national survey on repository infrastructure, metadata and persistent identifiers, interoperability, services, and governance and sustainability. The survey received 35 responses representing 39 institutions, including 36 of the 37 swissuniversities member institutions that operated or used a repository at the time of the survey (97%). The [survey dataset](https://doi.org/10.5281/zenodo.19365107) is openly available.
+
+Swiss repositories have strong technical foundations. Among surveyed repositories, 89% assign DOIs, 89% expose OAI-PMH and 66% provide a REST API. DSpace and the Invenio lineage, including Zenodo used as institutional infrastructure, together account for 86% of surveyed repositories. This concentration creates opportunities for shared implementations, metadata mappings and coordinated upgrades.
+
+Technical capabilities are not consistently activated. Only 43% of respondents report compliance with the OpenAIRE Guidelines and 37% confirm registration with OpenAIRE. Although 80% of repositories support ORCID, around one third of these repositories link only 1–25% of authors to an ORCID iD. ROR adoption stands at 40%, and only 9% of repositories provide regular metadata snapshots for bulk reuse.
+
+> The gap to close is one of activation, not of missing capability.
+>
+> — NAIF Final Report, Section 5.3.5
+
+The organisational conditions for closing this gap vary considerably. Repository teams have a median staffing level of 0.8 full-time equivalents (33 respondents). Sixty per cent of repositories operate without a formal oversight body, and 69% of respondents rate resource constraints as a somewhat or very problematic challenge. The same applies to AI bots and scrapers for 66% of respondents. Configuration autonomy and staffing capacity are associated with the extent to which repositories activate services.
+
+International comparisons suggest that Swiss repositories perform strongly on DOI assignment (89% compared with 46% in the European comparator), but lag on self-reported compliance with the OpenAIRE Guidelines (43% compared with 74%). The findings describe self-reported practices; comparisons are indicative because survey designs, definitions and dates differ.
+
+The gap analysis translates the findings into 83 recommendations across five strategic zones: Activate Interoperability, Build the Swiss PID Graph, Right-Size Governance and Capacity, Align Policy, and Coordinate Through Communities. The roadmap distinguishes three implementation waves: 41 immediate actions, 30 coordinated national workstreams requiring shared standards, and 12 longer-term structural actions. A National Working Group for Institutional Repositories is proposed to sustain coordination, define shared standards and good practices, and support implementation. Immediate actions can begin independently of the proposed working group.
+
+<!-- TODO: The final report has no licence yet (EDITORIAL.md BK-05). Update the rights statement in the caption below when the licence is set. -->
+
+![The roadmap at a glance: 83 recommendations by strategic zone and implementation wave. Source: NAIF Final Report, Track 3 chapter, based on the Track 3 analytical report. Rights: NAIF project.](images/roadmap-at-a-glance.png){fig-alt="Diagram titled The roadmap at a glance. It sorts 83 recommendations into five strategic zones (rows) and three implementation waves (columns). Wave 1, immediate actions, has 41 recommendations; Wave 2, coordinated national workstreams, has 30; Wave 3, structural longer-horizon actions, has 12. Circles show the count per zone and wave: Zone 1, Activate Interoperability, 35 in total (18, 16, 1); Zone 2, Build the Swiss PID Graph, 5 (2, 2, 1); Zone 3, Right-Size Governance and Capacity, 26 (10, 8, 8); Zone 4, Align Policy, 7 (4, 3, none); Zone 5, Coordinate Through Communities, 10 (7, 1, 2). Each zone also names two priority actions by R-code with a short label."}
+
+### Track 4: enhancement of national and global academic data
+
+Track 4 brought together domain experts to improve metadata quality and interoperability. Participants reviewed and prioritised 16 proposed actions, consolidated into four initiatives addressing organisational, authorship, funding and Open Access metadata.
+
+**Organisational metadata.** Building on more than 6,000 institutional name variants curated during TOBI in OpenOrgs, the initiative explored an openly reusable dataset linking affiliation variants to institutions and their identifiers. Existing data offer a starting point for institutional validation. Shared attribution rules are needed for organisational units, joint affiliations and historical names, as well as responsibilities for maintaining the mappings. The dataset had not yet been published at the time of reporting, and no quantified improvement in matching or publication coverage had been demonstrated.
+
+**Authorship metadata.** An exploratory ORCID enrichment pilot at the University of Fribourg examined 26 FOLIA repository records with partial ORCID attribution. Across 115 author entries, the pilot identified 14 additional ORCID iDs, increasing coverage from 42.6% to 54.8% and recovering 21.2% of missing identifiers. Nine records benefited, including four reaching complete attribution. The results describe inferred links rather than researcher-confirmed changes to live records. A separate preliminary legal and governance assessment examined a one-time validated ORCID link through the university portal. The analysis identified no blanket statutory prohibition, but has not established that the proposed requirement is lawful. The institutional legal review remains outstanding.
+
+**Funding metadata.** The initiative identified requirements for linking repository publications to research grants through the OpenAIRE Graph. Common funding metadata, OpenAIRE compatibility, metadata exchange and persistent grant identifiers are central to this approach. Grant DOIs could help overcome limitations of award-number-based matching. A proof of concept involving SNSF, EPFL and OpenAIRE compares publication-grant links from the OpenAIRE Graph, SNSF internal monitoring and EPFL's Infoscience repository. The comparison is ongoing and will assess coverage, matching quality and metadata gaps.
+
+**Open Access metadata.** A preliminary field mapping and staged roadmap examined how repository metadata could support the Swiss Open Access Monitor. The proposed Core tier covers essential descriptive and access information; the Advanced tier adds licences, embargo dates, publication versions and funding references. Collaboration with the ZHAW-led Cost Monitoring OA project offers a route to continue the work. Shared definitions and validation procedures need to be agreed, and the mapping tested against institutional exports. The work has not resulted in an implemented national reporting system or a measured reduction in reporting effort.
+
+Our post on the [Track 4 extended report](../2026-12-14-track-4-extended-report/) gives more detail on the four initiatives.
+
+### Six cross-track insights
+
+Section 1.3 of the final report brings together six insights from the four tracks.
+
+#### Responsible use of research information requires context, valid data, and practical guidance
+
+Responsible research assessment should rely on more than bibliometric indicators. The suitability of indicators depends on the purpose, level of aggregation, disciplinary context and consequences of an assessment. Incomplete coverage and poor-quality metadata can distort the results. Frameworks such as SCOPE support the translation of DORA and CoARA principles into practical procedures. Reliable attribution, transparent provenance and documented validation procedures allow those being evaluated to verify the underlying data.
+
+#### Metadata quality and interoperability require action across the full metadata lifecycle
+
+Retrospective enrichment can improve existing records but cannot prevent new gaps. Reliable collection at source requires persistent identifiers and validation procedures integrated into institutional workflows. Information may be missing because it was never collected, because the system does not support the required fields, or because locally available information is not exposed. Interoperability must therefore be addressed across collection, storage, validation, exchange and reuse. Monitoring and metadata quality reinforce each other: better metadata enable more reliable monitoring, while monitoring requirements give institutions incentives to improve metadata.
+
+#### The immediate challenge for repositories is activation and harmonisation rather than the development of new infrastructure
+
+The technical foundations for an interoperable national ecosystem largely exist. Variation in metadata quality, workflows, implementation and standards compliance limits their use. The concentration of repositories in two platform families creates favourable conditions for shared implementations and coordinated upgrades. The strategic opportunity is to connect and strengthen existing infrastructure through common standards, interfaces and quality expectations.
+
+#### Persistent identifiers are widely available, but operational adoption remains uneven
+
+DOI assignment and ORCID support are widespread, but author-level ORCID linkage, organisational identifiers and broader entity modelling remain uneven. Automated identifier capture and integration into repository workflows could improve the links between research outputs, researchers, organisations, projects and grants. Persistent identifiers alone do not guarantee correct attribution; transparent provenance, validation and documented attribution rules remain necessary.
+
+#### Governance and institutional capacity are critical enablers of progress
+
+International experience shows that coordination begins with governance. Shared rules, institutional commitment and clear decision-making structures provide a foundation for technical services. Swiss repository practices show associations between configuration autonomy, staffing and activated capabilities. Limited capacity also affects research assessment, where specialist expertise and access to data vary considerably between institutions. Pooling resources and expertise can support both interoperability and responsible research assessment.
+
+#### National coordination offers the greatest opportunity for collective impact
+
+Institutions face shared challenges in metadata harmonisation, standards adoption, preservation, reporting, governance and vendor relationships. Shared standards, mappings, tools, validation procedures and specialist expertise can reduce duplicated effort. Coordination should begin with concrete use cases, demonstrate value and expand progressively. Existing communities and infrastructures provide starting points, while sustained coordination requires clear mandates, resources and accountability.
+
+## What's next
+
+The final report identifies two complementary building blocks for continued work beyond NAIF: an empirical assessment of repository metadata and sustained coordination through communities of practice.
+
+The PrePilot, scoped jointly by Tracks 2 and 3 and taken forward by EPFL and the University of Zurich as a follow-up initiative, is designed to assess metadata exposed through APIs and OAI-PMH. Its current scope covers publications from 2022 to 2025 in ZORA and Infoscience, using 31 fields derived from DataCite, OpenAIRE and the Swiss Open Access Monitor. The methodology distinguishes structural, configurational and exposure-related gaps. Data collection had not begun at the time of reporting. The PrePilot does not yet provide empirical evidence of the feasibility of national metadata aggregation.
+
+The Swiss DSpace User Group and SLiNER's Open Access Working Group (AKOA) provide opportunities for implementing selected roadmap recommendations. A National Working Group for Institutional Repositories is proposed for continued coordination. Participation, responsibilities and resources remain to be clarified.
+
+The outlook identifies four priorities: strengthening existing infrastructure, reducing duplication of effort through collaboration, developing services around concrete use cases and advancing responsible research assessment. Potential applications include Open Access monitoring based on repository metadata, publication-grant linking, improved attribution of Swiss research in international databases and practical guidance on responsible indicator use. The Swiss Year of Scientometrics community provides a forum for continuing the latter work.
+
+> National coordination creates value when it enables repository teams to achieve more with the limited resources they already have.
+>
+> — NAIF Final Report, Section 4.7
+
+## What to reuse
+
+The NAIF Final Report brings together the executive summary, the six cross-track insights, the project background, the four track chapters and the outlook. Separate accompanying reports provide further detail on the Track 1 study, the Track 3 repository analysis and the [Track 4 initiatives](../2026-12-14-track-4-extended-report/).
+
+The [NAIF Zenodo community](https://zenodo.org/communities/naif) provides persistent access to published project outputs, including the [national repository survey dataset](https://doi.org/10.5281/zenodo.19365107) and workshop materials. The [NAIF portal](../../) brings together project outputs, news, events and dashboards for continued use beyond the project period.

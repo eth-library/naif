@@ -1,0 +1,98 @@
+---
+title: 'NAIF Track 1 report: responsible use of quantitative scientometric indicators'
+subtitle: Survey, interviews and literature review at 13 Swiss higher education institutions
+date: '2027-01-11'
+lang: en-UK
+author:
+- name: Moritz Twente
+  orcid: 0009-0005-7187-9774
+  affiliation: University of Basel
+- name: Dr Rüdiger Mutz
+  orcid: 0000-0003-3345-6090
+  affiliation: CHESS, University of Zurich
+description: The NAIF Track 1 report examines how 13 Swiss higher education institutions use quantitative scientometric indicators and what they need to use them responsibly in line with DORA and CoARA.
+other-links:
+- text: 'Related post: NAIF final report'
+  href: ../../posts/2026-12-14-naif-final-report/
+- text: 'Related post: Open and responsible scientometric evidence (7th SYoS workshop)'
+  href: ../../posts/2026-11-03-open-responsible-scientometric-evidence-syos-workshop/
+categories:
+- Track 1
+tags:
+- Research assessment
+- Scientometric indicators
+- Responsible use
+proofread: false
+image: images/fig-q2-situations.svg
+image-alt: "Horizontal stacked bar chart of 12 situations in which 13 institutions use quantitative scientometric indicators. Yes counts: monitoring 9, self-assessment 9, reporting 9, evaluation of a research unit 8, appointment of professors 8, accreditation 7, benchmarking 6, marketing 5, personal recruitment 4, research 3, scientific career 2, funding 2. Funding has the most 'would not use' answers (7)."
+image-caption: 'Situations in which quantitative scientometric indicators are currently used, all institutions (N = 13). Source: Twente and Mutz (2026), NAIF Track 1 report, Figure "Question 2". Rights: CC BY 4.0.'
+toc: true
+draft: true
+---
+
+<!-- TODO: The post is based on version 0.1 of the report (26 November 2026). Recheck all numbers against the published Zenodo version. -->
+<!-- TODO: Link both mentions of the Track 1 report to DOI 10.5281/zenodo.24561121 when it is live (reserved, not live on 2026-12-08). The pre-commit link check rejects unresolved DOIs. Add the Zotero reference. -->
+<!-- TODO: The discussion and recommendations chapters of v0.1 await author approval. Recheck the "What's next" section against the final text. -->
+
+## Why it matters
+
+Many Swiss higher education institutions (HEIs) have committed to the San Francisco Declaration on Research Assessment (DORA) or the Coalition for Advancing Research Assessment (CoARA). Both initiatives ask institutions to base research assessment primarily on qualitative judgement and to use quantitative indicators only responsibly. It is less clear how institutions put this commitment into practice.
+
+Track 1 of NAIF addresses this question. Its objective is a set of quantitative scientometric indicators (QSI) and guidelines for their responsible use in monitoring and research assessment, from the level of the individual researcher to the national level. The Track 1 report by Moritz Twente and Dr Rüdiger Mutz provides the evidence base for this set.
+
+The topic also matters for the other NAIF tracks. Which indicators institutions want to use determines which metadata repositories must provide. The quality of these metadata, in turn, limits which indicators can be calculated responsibly.
+
+## What we did
+
+Track 1 combined three approaches:
+
+- a **workshop** with stakeholders in September 2025, the [6th Swiss Year of Scientometrics (SYoS) workshop](../2025-10-31-responsible-use-of-quantitative-scientometric-indicators/);
+- a **literature review** of international declarations, scientometric handbooks and guidelines, the SCOPE framework and selected best practices;
+- **questionnaire-based focus group discussions** with staff from libraries, quality assurance and research departments at 13 Swiss HEIs.
+
+The 13 institutions comprise eight universities, the two Swiss Federal Institutes of Technology (ETHs) and three universities of applied sciences (UAS). They were selected by region and type of institution. The focus groups took place from early to mid-2026. The questionnaire combined closed and open-ended questions on four topics: the implementation of responsible use, the situations in which institutions use QSI, the indicators and tools they use, and the future of responsible use in Switzerland. The team analysed the questionnaires quantitatively and summarised the interview protocols by theme.
+
+The sample is not representative of all Swiss HEIs. All three UAS come from the same region, so differences between regions and types of institution cannot be separated. The answers are not official statements of the institutions, and the report makes no statements about individual HEIs.
+
+## What we found
+
+### Commitments exist, but practice remains decentralised
+
+All 13 institutions use QSI. Seven of them have signed an international declaration or regulation such as CoARA, and two have taken concrete steps towards implementation. The interviews show how this commitment works in practice. Implementation is decentralised and depends on context, and central strategies are rare. QSI mostly complement peer review rather than steer decisions. The report therefore suggests that signing a declaration and implementing it in daily practice are two distinct steps.
+
+### Institutions use QSI mainly for monitoring and reporting
+
+Most institutions use QSI for monitoring, self-assessment and reporting (9 of 13 each). Further uses are the appointment of professors (8 of 13), the evaluation of research units (8 of 13), accreditation (7 of 13) and benchmarking (6 of 13). Few institutions use QSI for decisions about scientific careers or funding (2 of 13 each). Seven of 13 institutions would not use QSI for funding even if suitable indicators were available.
+
+### Publication and citation metrics remain the most important indicators
+
+Seven of 13 institutions rate metrics based on publications and citations as important or very important. Indicators of the openness and accessibility of research outcomes receive mixed ratings: five institutions rate them as important and six as moderately important. Altmetrics, collaboration metrics and indicators for the UN Sustainable Development Goals are less important. The interviews add that commercial tools such as SciVal and Dimensions are costly, and that the long-term stability of open sources such as OpenAlex is questioned.
+
+### Disciplinary cultures shape the use of indicators
+
+The questionnaire recorded answers at the level of the institution. The interviews, however, identify differences between disciplines as a central challenge. Publication and citation metrics play a larger role in the natural sciences, medicine and economics than in the humanities, theology and law. At UAS, practice-oriented achievements and regional transfer are more important, and classic bibliometrics often cannot capture them. Interviewees therefore consider a discipline-specific design of indicators and weightings necessary.
+
+### Institutions want principles and practical guidance
+
+The strongest agreement concerns shared criteria for good QSI use: 10 of 13 institutions rate them as important or very important. Handbooks for responsible use and guidelines on tensions between openness and responsible use also receive broad support (11 of 13 each rate them as moderately important or important). By contrast, 8 of 13 institutions consider a Certificate of Advanced Studies (CAS) in research assessment less important or unimportant. The interviews do not reject training as such. They prefer compact formats for specific target groups, such as appointment committees.
+
+## What's next
+
+The interviews favour a "principles before infrastructure" approach. Institutions first want a common reference point for responsible use that respects disciplinary differences. Shared services should then cover existing reporting needs and reduce the administrative burden.
+
+On this basis, the report recommends six steps:
+
+1. Define shared principles and criteria for good QSI use.
+2. Provide practical guidance, for example a handbook or a service catalogue of indicators.
+3. Account for disciplinary differences in the design of indicators.
+4. Build competences with compact training formats.
+5. Clarify infrastructure needs before building infrastructure.
+6. Use the results to develop the Track 1 indicator set.
+
+The [NAIF final report](../2026-12-14-naif-final-report/) places these findings in the context of the other three tracks. The Swiss Year of Scientometrics community provides a forum to continue the discussion, as the [SYoS panel discussion](../2026-10-28-syos-panel-discussion/) and the [7th SYoS workshop](../2026-11-03-open-responsible-scientometric-evidence-syos-workshop/) showed.
+
+## What to reuse
+
+- The NAIF Track 1 report presents the survey results, the interview evidence and the literature review. Its appendix reproduces the questionnaire.
+- The earlier poster [*On the Current and Future Uses of Quantitative Scientometric Indicators (QSI) in Swiss Higher Education Institutions*](https://doi.org/10.5281/zenodo.18656169) introduced the planned institutional survey.
+- The [DORA & CoARA in Swiss Higher Education](../../dashboards/naif/) dashboard documents the formal commitments of Swiss HEIs.

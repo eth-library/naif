@@ -1,0 +1,57 @@
+---
+title: "Closing NAIF: thank you to our partners and community"
+subtitle: "Looking back on collaboration across Swiss higher education"
+date: "2027-01-31"
+lang: en-UK
+author:
+  - name: "Dr David Johann"
+    orcid: "0000-0002-8970-9686"
+    affiliation: "ETH Library, ETH Zurich"
+  - name: "Dr Moritz Mähr"
+    orcid: "0000-0002-1367-1618"
+    affiliation: "ETH Library, ETH Zurich"
+description: "As NAIF comes to an end, we thank our project partners, contributors, community and swissuniversities for their commitment to making Swiss research results more findable and interoperable."
+categories:
+  - "General"
+tags:
+  - "Collaboration"
+  - "Interoperability"
+  - "Open research information"
+proofread: false
+other-links:
+  - text: "Related post: NAIF final report"
+    href: "../../posts/2026-12-14-naif-final-report/"
+  - text: "Related post: NAIF Track 1 report"
+    href: "../../posts/2027-01-11-track-1-extended-report/"
+image: "images/naif-portal.png"
+image-alt: "Screenshot of the NAIF portal home page with the green menu bar, the project title and a list of upcoming events"
+image-caption: "The NAIF portal remains available after the end of the project. Screenshot captured on 2026-12-08. Source: https://eth-library.github.io/naif/. Rights: NAIF project."
+toc: true
+draft: true
+---
+
+## What we achieved together
+
+Today, 31 January 2027, the project *National Approach for Interoperable repositories and Findable research results* (NAIF) officially comes to an end. Since July 2025, colleagues from across Swiss higher education have worked together to improve the visibility of Swiss research, the interoperability of institutional repositories and the responsible use of research information.
+
+Our four tracks brought together different perspectives on these shared objectives. We examined the use of quantitative scientometric indicators at 13 higher education institutions, learnt from national approaches in Denmark, Finland and the Netherlands, surveyed repositories covering 39 institutions and developed 83 recommendations for the repository landscape, and explored practical ways to improve academic metadata. The [NAIF final report](../2026-12-14-naif-final-report/) brings these findings together and identifies priorities for continued collaboration.
+
+## Thank you to our partners and funders
+
+We thank **swissuniversities** for co-funding NAIF through the Programme Open Science II, and all eight project partner institutions for initiating, financing and supporting the project: ETH Library (ETH Zurich, project lead), EPFL, the University of Zurich (including CHESS), the University of Fribourg, the University of Neuchâtel, the University of St. Gallen, ZHAW Zurich University of Applied Sciences and St. Gallen University of Teacher Education (PHSG).
+
+![NAIF partner institutions and swissuniversities. Source: NAIF website. Rights: trademarks of the respective institutions.](../../images/logos/all-logos.jpg){fig-alt="Logos of the eight NAIF partner institutions and swissuniversities"}
+
+Our thanks go to the track leads, institutional coordinators, contributors and reviewers, to Simon Willemin for his role in establishing and initially co-leading NAIF, and to everyone who supported project administration, coordination, proofreading and editorial work.
+
+## Thank you to the NAIF community
+
+NAIF benefited from expertise well beyond its partner institutions. We thank the repository teams and research assessment specialists who took part in our surveys and interviews, the workshop participants and speakers, and the international experts who shared their experience.
+
+We thank SLiNER and the Swiss Year of Scientometrics community, and colleagues from the Swiss National Science Foundation (SNSF), Switch, SLSP, CERN, Wikimedia CH, Lib4RI, HES-SO, Bern University of Applied Sciences and the University of Applied Sciences of the Grisons. We are grateful to everyone who helped develop, test, review and share our outputs. Appendix A of the final report acknowledges project members and community participants.
+
+## Beyond NAIF
+
+The project's results remain available through the [NAIF portal](../../) and the [NAIF community on Zenodo](https://zenodo.org/communities/naif). We hope the relationships strengthened through NAIF, together with its reports, data and recommendations, will provide a foundation for continued collaboration.
+
+Thank you to everyone who made NAIF possible.
