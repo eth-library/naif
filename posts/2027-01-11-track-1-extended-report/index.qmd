@@ -36,7 +36,7 @@ draft: true
 
 ## Why it matters
 
-Many Swiss higher education institutions (HEIs) have committed to the San Francisco Declaration on Research Assessment (DORA) or the Coalition for Advancing Research Assessment (CoARA). Both initiatives ask institutions to base research assessment primarily on qualitative judgement and to use quantitative indicators only responsibly. It is less clear how institutions put this commitment into practice.
+Many Swiss higher education institutions (HEIs) have committed to the San Francisco Declaration on Research Assessment (DORA) or the Coalition for Advancing Research Assessment (CoARA). CoARA and the Leiden Manifesto ask institutions to base research assessment primarily on qualitative judgement, supported by a responsible use of quantitative indicators. It is less clear how institutions put this commitment into practice.
 
 Track 1 of NAIF addresses this question. Its objective is a set of quantitative scientometric indicators (QSI) and guidelines for their responsible use in monitoring and research assessment, from the level of the individual researcher to the national level. The Track 1 report by Moritz Twente and Dr Rüdiger Mutz provides the evidence base for this set.
 
@@ -74,7 +74,7 @@ The questionnaire recorded answers at the level of the institution. The intervie
 
 ### Institutions want principles and practical guidance
 
-The strongest agreement concerns shared criteria for good QSI use: 10 of 13 institutions rate them as important or very important. Handbooks for responsible use and guidelines on tensions between openness and responsible use also receive broad support (11 of 13 each rate them as moderately important or important). By contrast, 8 of 13 institutions consider a Certificate of Advanced Studies (CAS) in research assessment less important or unimportant. The interviews do not reject training as such. They prefer compact formats for specific target groups, such as appointment committees.
+The strongest agreement concerns shared criteria for good QSI use: 10 of 13 institutions rate them as important or very important. Handbooks for responsible use and guidelines on tensions between openness and responsible use also receive broad support. Seven and eight institutions respectively rate them as important, and 11 of 13 each rate them as at least moderately important. By contrast, 8 of 13 institutions consider a Certificate of Advanced Studies (CAS) in research assessment less important or unimportant. The interviews do not reject training as such. They prefer compact formats for specific target groups, such as appointment committees.
 
 ## What's next
 
