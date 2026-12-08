@@ -22,11 +22,13 @@ toc: true
 
 ## Details
 
+This event already took place on 3 November 2026.
+
 - Date: Tuesday, 3 November 2026
 - Time: 10:00–12:30 CET (UTC+1)
 - Location: Online via Zoom
 - Language: English
-- Registration: [Register via Zoom](https://uni-goettingen.zoom-x.de/meeting/register/ErDUh2FaSZ6m4BYjYOQXaQ)
+- Registration: ~~Register via Zoom~~
 - Event page: [OA Datenpraxis workshop announcement](https://oa-datenpraxis.de/en/events/webinar_20260626.html) (original announcement; still lists the cancelled June date)
 
 This is the rescheduled session following the cancellation of the original workshop due to illness. The date and registration link above follow the organisers' announcement of 29 September 2026.
