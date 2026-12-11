@@ -5,15 +5,18 @@
   "creators": [
     {
       "name": "Maehr, Moritz",
-      "affiliation": "ETH Zurich"
+      "affiliation": "ETH Zurich",
+      "orcid": "0000-0002-1367-1618"
     },
     {
       "name": "Giuliani, Germano",
-      "affiliation": "ETH Zurich"
+      "affiliation": "ETH Zurich",
+      "orcid": "0000-0002-6389-2355"
     },
     {
       "name": "Willemin, Simon",
-      "affiliation": "University of Bern"
+      "affiliation": "University of Bern",
+      "orcid": "0009-0003-5802-9113"
     }
   ],
   "license": "cc-by-4.0",
@@ -41,5 +44,6 @@
       "scheme": "url"
     }
   ],
-  "access_right": "open"
+  "access_right": "open",
+  "notes": "Licences: source code under AGPL-3.0-or-later (LICENSE-AGPL.md); text and media under CC-BY-4.0 (LICENSE-CCBY.md). The licence field lists CC-BY-4.0 for the website content."
 }

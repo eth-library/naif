@@ -1,5 +1,6 @@
 {
   "name": "naif-website",
+  "version": "1.0.0-rc.1",
   "private": true,
   "description": "NAIF project website (Quarto)",
   "scripts": {
