@@ -1,7 +1,7 @@
 ---
 title: 'NAIF Track 4 extended report: enhancement of academic data'
 subtitle: Four initiatives to improve organisational, authorship, funding and Open Access metadata
-date: '2026-12-14'
+date: '2026-12-15'
 lang: en-UK
 author:
 - name: Dr Moritz Mähr
@@ -30,26 +30,60 @@ toc: true
 draft: true
 ---
 
-<!-- TODO: Confirm publication date, title and author metadata. -->
-<!-- TODO: Link the extended Track 4 report, DOI 10.5281/zenodo.24137681 (reserved, not yet live on 2026-12-08), and add the Zotero reference. -->
-<!-- TODO: Consider a screenshot of the published report record once it is live. -->
+<!-- TODO: Link "extended Track 4 report" (DOI 10.5281/zenodo.24137681) when the record is published. The pre-commit link check rejects unresolved DOIs. -->
+<!-- TODO: Link "NAIF final report" (DOI 10.5281/zenodo.25004609) when the record is published. -->
 
 ## Why it matters
 
-TBD
+Swiss repositories hold a large share of the country's research output. Reuse of this output depends on metadata that identify who wrote it, where they work, who funded it and how readers can access it. Gaps in these data limit monitoring, reporting and responsible research assessment.
+
+Track 4 of NAIF worked on these gaps. The extended Track 4 report, *Enhancement of National and Global Academic Data*, documents the work in full. It gives methods, evidence, limitations and recommendations for four data families: organisations, researchers, funding and Open Access. The [NAIF final report](../2026-12-14-naif-final-report/) summarises the same work.
 
 ## What we did
 
-TBD
+Track 4 brought together domain experts from Swiss higher education institutions and partner organisations. The work had four stages:
+
+- **10 September 2025:** a lightning talk at the first Swiss Open Academic Data Day at ETH Zurich introduced the track.
+- **15 October 2025:** the first workshop in Neuchâtel collected exploratory maps and 16 proposed actions. See the [event page](../../events/2025-10-15-improving-academic-metadata-neuchatel/).
+- **8 December 2025:** 21 participants from 15 institutions rated the 16 actions online with an Agreement & Certainty Matrix. Six actions were rated simple, and none fell into the chaos domain. See the [post on this workshop](../2026-02-10-track-4-workshop-2025-12-08/).
+- **6 May 2026:** the third workshop in Bern consolidated eight draft proposals into four initiatives. See the [post on the Bern workshop](../2026-06-29-track-4-workshop-bern/).
+
+A final online meeting on 28 September 2026 reviewed the four initiatives and discussed how to continue the work.
 
 ## What we found
 
-TBD
+The initiatives reached different stages. The report separates what the groups achieved from what still needs testing.
+
+**Organisations.** Building on more than 6,000 institutional name variants that ETH Library curated in OpenOrgs during TOBI, the group started a working dataset that links affiliation variants to Swiss institutions. Existing, partly curated data give institutions a starting point. Manual review stays necessary. Institutions must still agree on the level of detail, on joint and historical units, and on who maintains the mappings. The dataset is not yet published. The group has not measured any gain in matching or coverage.
+
+**Researchers.** A pre-pilot at the University of Fribourg tested ORCID enrichment on 26 FOLIA repository records. Across 115 author entries, ORCID coverage rose from 42.6% to 54.8%. The routine found 14 additional iDs. These links are inferred. Researchers have not confirmed them, and the sample is small and purposive. A separate preliminary legal and governance assessment examined a one-time validated ORCID link through the university portal. It found no blanket legal prohibition. It does not show that the requirement is lawful. The institutional legal review is still open.
+
+**Funding.** The group set out the requirements for linking repository publications to grants through the OpenAIRE Graph. Matching mostly relies on award numbers. Grant DOIs could remove weaknesses of this approach. The main barrier is inconsistent funding metadata, not missing infrastructure. A proof of concept with SNSF, EPFL and OpenAIRE compares publication–grant links from three sources. The comparison is still running, so there is no evidence yet on coverage or matching quality.
+
+**Open Access.** The group mapped repository metadata against the needs of the Swiss Open Access Monitor (NOAM). It proposed a two-level model. The Core level covers essential descriptive and access fields. The Advanced level adds licences, embargo dates, publication versions and funding references. The model is documentation only. No repository has tested it, and no national reporting system exists.
+
+Three conclusions apply to all four families:
+
+- Build on existing standards and infrastructure: OpenAIRE, DataCite, ORCID and ROR.
+- Combine automation with informed review, and keep provenance.
+- Treat metadata stewardship as an institutional responsibility with clear ownership.
 
 ## What's next
 
-TBD
+The report recommends focused pilots with comparable evidence. Pilots should record coverage and matching accuracy, but also unresolved cases, manual effort and maintenance cost. Improving existing records should go together with better collection at source.
+
+The final meeting named routes for continued work: the Swiss DSpace user group, NOAM and AKOA, the SNSF–EPFL–PHSG collaboration, Wikimedia CH and the Open Access Cost Monitoring project. Responsibilities and commitments still need confirmation.
 
 ## What to reuse
 
-TBD
+The extended Track 4 report (DOI 10.5281/zenodo.24137681) is the main reference. It also contains the full list of 16 actions in Appendix A and the references behind each initiative. Fourteen contributors from Swiss universities, SNSF, SWITCH, SLSP and other partner institutions wrote it.
+
+Other reusable outputs include:
+
+- the workshop slides on Zenodo (see the image above);
+- the Track 4 Trello board with exploratory maps and 16 rated actions;
+- the Core and Advanced Open Access metadata model for NOAM;
+- the design of the SNSF–EPFL–PHSG funding proof of concept;
+- the Fribourg ORCID pre-pilot and a proposed human-reviewed second phase.
+
+The [NAIF Zenodo community](https://zenodo.org/communities/naif) keeps published project outputs. The [NAIF portal](../../) links to news, events and dashboards.

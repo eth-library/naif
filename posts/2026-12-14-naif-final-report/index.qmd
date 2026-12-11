@@ -76,10 +76,6 @@ Swiss repositories have strong technical foundations. Among surveyed repositorie
 
 Technical capabilities are not consistently activated. Only 43% of respondents report compliance with the OpenAIRE Guidelines and 37% confirm registration with OpenAIRE. Although 80% of repositories support ORCID, around one third of these repositories link only 1–25% of authors to an ORCID iD. ROR adoption stands at 40%, and only 9% of repositories provide regular metadata snapshots for bulk reuse.
 
-> The gap to close is one of activation, not of missing capability.
->
-> — NAIF Final Report, Section 5.3.5
-
 The organisational conditions for closing this gap vary considerably. Repository teams have a median staffing level of 0.8 full-time equivalents (33 respondents). Sixty per cent of repositories operate without a formal oversight body, and 69% of respondents rate resource constraints as a somewhat or very problematic challenge. The same applies to AI bots and scrapers for 66% of respondents. Configuration autonomy and staffing capacity are associated with the extent to which repositories activate services.
 
 International comparisons suggest that Swiss repositories perform strongly on DOI assignment (89% compared with 46% in the European comparator), but lag on self-reported compliance with the OpenAIRE Guidelines (43% compared with 74%). The findings describe self-reported practices; comparisons are indicative because survey designs, definitions and dates differ.
@@ -140,11 +136,7 @@ The PrePilot, scoped jointly by Tracks 2 and 3 and taken forward by EPFL and the
 
 The Swiss DSpace User Group and SLiNER's Open Access Working Group (AKOA) provide opportunities for implementing selected roadmap recommendations. A National Working Group for Institutional Repositories is proposed for continued coordination. Participation, responsibilities and resources remain to be clarified.
 
-The outlook identifies four priorities: strengthening existing infrastructure, reducing duplication of effort through collaboration, developing services around concrete use cases and advancing responsible research assessment. Potential applications include Open Access monitoring based on repository metadata, publication-grant linking, improved attribution of Swiss research in international databases and practical guidance on responsible indicator use. The Swiss Year of Scientometrics community provides a forum for continuing the latter work.
-
-> National coordination creates value when it enables repository teams to achieve more with the limited resources they already have.
->
-> — NAIF Final Report, Section 4.7
+The outlook identifies four priorities: strengthening existing infrastructure, reducing duplication of effort through collaboration, developing services around concrete use cases and advancing responsible research assessment. Potential applications include Open Access monitoring based on repository metadata, publication-grant linking, improved attribution of Swiss research in international databases and practical guidance on responsible indicator use. The Swiss Year of Scientometrics community provides a forum for continuing the latter work.<https://app.dasch.swiss/project/OVf9fHCnT5qRzQc0ZRW_TQ/data>
 
 ## What to reuse
 
