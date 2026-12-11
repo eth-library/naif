@@ -2,6 +2,18 @@ cff-version: 1.2.0
 title: "NAIF project website"
 message: "If you use this website content or code, please cite this repository."
 type: software
+version: "1.0.0-rc.1"
+date-released: "2026-12-11"
+abstract: >-
+  Source and rendered snapshot of the NAIF project website. NAIF (National Approach for
+  Interoperable repositories and Findable research results) improves interoperability and metadata
+  quality across Swiss institutional repositories.
+keywords:
+  - "research data management"
+  - "institutional repositories"
+  - "interoperability"
+  - "metadata quality"
+  - "Switzerland"
 authors:
   - given-names: "Moritz"
     family-names: "Maehr"
@@ -17,4 +29,6 @@ authors:
     website: "https://www.dh.unibe.ch/ueber_uns/personen/willemin_simon/index_ger.html"
 repository-code: "https://github.com/eth-library/naif"
 url: "https://eth-library.github.io/naif/"
-license: "AGPL-3.0-or-later"
+license:
+  - "AGPL-3.0-or-later"
+  - "CC-BY-4.0"

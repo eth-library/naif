@@ -21,8 +21,21 @@ Thanks for considering a contribution.
 
 4. Open a pull request.
 
-For tagged releases, also run `npm run release:prepare -- --tag vX.Y.Z` and commit the generated
-archive before publishing the release so Zenodo captures the rendered site snapshot.
+## Releases
+
+Zenodo archives each GitHub release. Metadata comes from `.zenodo.json`. Keep `CITATION.cff` and
+`.zenodo.json` in sync.
+
+1. Update `version` and `date-released` in `CITATION.cff`. Update `CHANGELOG.md`.
+2. Run `npm run release:prepare -- --tag vX.Y.Z`.
+3. Commit the generated archive in `release-artifacts/`.
+4. Create a signed tag: `git tag -s vX.Y.Z`. Push the tag.
+5. Publish the GitHub release. Publish release candidates as normal releases, not pre-releases.
+   Zenodo documents no rule for pre-releases.
+6. Check the Zenodo record. Add the DOI to `README.md` and `CITATION.cff`.
+
+Publish the release only after the archive commit is on `main`. The release workflow attaches the
+site archive after publication, so Zenodo does not see that copy.
 
 ## Quarto builds
 

@@ -1,0 +1,45 @@
+{
+  "title": "NAIF project website",
+  "upload_type": "software",
+  "description": "<p>Source and rendered snapshot of the NAIF project website. NAIF (National Approach for Interoperable repositories and Findable research results) improves interoperability and metadata quality across Swiss institutional repositories.</p>",
+  "creators": [
+    {
+      "name": "Maehr, Moritz",
+      "affiliation": "ETH Zurich"
+    },
+    {
+      "name": "Giuliani, Germano",
+      "affiliation": "ETH Zurich"
+    },
+    {
+      "name": "Willemin, Simon",
+      "affiliation": "University of Bern"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "research data management",
+    "institutional repositories",
+    "interoperability",
+    "metadata quality",
+    "Switzerland"
+  ],
+  "communities": [
+    {
+      "identifier": "naif"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "relation": "isSupplementTo",
+      "identifier": "https://eth-library.github.io/naif/",
+      "scheme": "url"
+    },
+    {
+      "relation": "isDerivedFrom",
+      "identifier": "https://github.com/eth-library/naif",
+      "scheme": "url"
+    }
+  ],
+  "access_right": "open"
+}
