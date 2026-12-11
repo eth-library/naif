@@ -1,0 +1,49 @@
+{
+  "title": "NAIF project website",
+  "upload_type": "software",
+  "description": "<p>Source and rendered snapshot of the NAIF project website. NAIF (National Approach for Interoperable repositories and Findable research results) improves interoperability and metadata quality across Swiss institutional repositories.</p>",
+  "creators": [
+    {
+      "name": "Maehr, Moritz",
+      "affiliation": "ETH Zurich",
+      "orcid": "0000-0002-1367-1618"
+    },
+    {
+      "name": "Giuliani, Germano",
+      "affiliation": "ETH Zurich",
+      "orcid": "0000-0002-6389-2355"
+    },
+    {
+      "name": "Willemin, Simon",
+      "affiliation": "University of Bern",
+      "orcid": "0009-0003-5802-9113"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "research data management",
+    "institutional repositories",
+    "interoperability",
+    "metadata quality",
+    "Switzerland"
+  ],
+  "communities": [
+    {
+      "identifier": "naif"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "relation": "isSupplementTo",
+      "identifier": "https://eth-library.github.io/naif/",
+      "scheme": "url"
+    },
+    {
+      "relation": "isDerivedFrom",
+      "identifier": "https://github.com/eth-library/naif",
+      "scheme": "url"
+    }
+  ],
+  "access_right": "open",
+  "notes": "Licences: source code under AGPL-3.0-or-later (LICENSE-AGPL.md); text and media under CC-BY-4.0 (LICENSE-CCBY.md). The licence field lists CC-BY-4.0 for the website content."
+}

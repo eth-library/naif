@@ -1,6 +1,6 @@
 [project]
 name = "naif-website"
-version = "0.1.0"
+version = "1.0.0rc1"
 description = "NAIF project website tooling"
 requires-python = ">=3.14"
 dependencies = [

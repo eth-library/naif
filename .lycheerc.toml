@@ -22,6 +22,10 @@ exclude = [
   "https://quarto.org/",
   "https://quarto.org/docs/reference/projects/websites.html",
   # Other frequently timing out URLs
+  # Live in browsers; time out from GitHub runners (checked 2026-12-11).
+  "https://www.zhaw.ch/en/about-us/person/jaek",
+  "https://www.zhaw.ch/en/university/",
+  "https://labs.onb.ac.at/en/topic/symposium-2026/",
   "https://issi2027.ntu.edu.tw/",
   "https://annualevent.dariah.eu/",
   "https://annualevent.dariah.eu/call-for-papers/",
