@@ -20,7 +20,7 @@ tags:
 proofread: false
 other-links:
 - text: 'Related post: NAIF Track 4 extended report'
-  href: ../../posts/2026-12-14-track-4-extended-report/
+  href: ../../posts/2026-12-15-track-4-extended-report/
 image: /images/logos/all-logos.jpg
 image-alt: Logos of the eight NAIF partner institutions and swissuniversities
 image-caption: 'NAIF partner institutions and swissuniversities. Source: NAIF website. Rights: trademarks of the respective institutions.'
@@ -98,7 +98,7 @@ Track 4 brought together domain experts to improve metadata quality and interope
 
 **Open Access metadata.** A preliminary field mapping and staged roadmap examined how repository metadata could support the Swiss Open Access Monitor. The proposed Core tier covers essential descriptive and access information; the Advanced tier adds licences, embargo dates, publication versions and funding references. Collaboration with the ZHAW-led Cost Monitoring OA project offers a route to continue the work. Shared definitions and validation procedures need to be agreed, and the mapping tested against institutional exports. The work has not resulted in an implemented national reporting system or a measured reduction in reporting effort.
 
-Our post on the [Track 4 extended report](../2026-12-14-track-4-extended-report/) gives more detail on the four initiatives.
+Our post on the [Track 4 extended report](../2026-12-15-track-4-extended-report/) gives more detail on the four initiatives.
 
 ### Six cross-track insights
 
@@ -136,10 +136,10 @@ The PrePilot, scoped jointly by Tracks 2 and 3 and taken forward by EPFL and the
 
 The Swiss DSpace User Group and SLiNER's Open Access Working Group (AKOA) provide opportunities for implementing selected roadmap recommendations. A National Working Group for Institutional Repositories is proposed for continued coordination. Participation, responsibilities and resources remain to be clarified.
 
-The outlook identifies four priorities: strengthening existing infrastructure, reducing duplication of effort through collaboration, developing services around concrete use cases and advancing responsible research assessment. Potential applications include Open Access monitoring based on repository metadata, publication-grant linking, improved attribution of Swiss research in international databases and practical guidance on responsible indicator use. The Swiss Year of Scientometrics community provides a forum for continuing the latter work.<https://app.dasch.swiss/project/OVf9fHCnT5qRzQc0ZRW_TQ/data>
+The outlook identifies four priorities: strengthening existing infrastructure, reducing duplication of effort through collaboration, developing services around concrete use cases and advancing responsible research assessment. Potential applications include Open Access monitoring based on repository metadata, publication-grant linking, improved attribution of Swiss research in international databases and practical guidance on responsible indicator use. The Swiss Year of Scientometrics community provides a forum for continuing the latter work.
 
 ## What to reuse
 
-The NAIF Final Report brings together the executive summary, the six cross-track insights, the project background, the four track chapters and the outlook. Separate accompanying reports provide further detail on the Track 1 study, the Track 3 repository analysis and the [Track 4 initiatives](../2026-12-14-track-4-extended-report/).
+The NAIF Final Report brings together the executive summary, the six cross-track insights, the project background, the four track chapters and the outlook. Separate accompanying reports provide further detail on the Track 1 study, the Track 3 repository analysis and the [Track 4 initiatives](../2026-12-15-track-4-extended-report/).
 
 The [NAIF Zenodo community](https://zenodo.org/communities/naif) provides persistent access to published project outputs, including the [national repository survey dataset](https://doi.org/10.5281/zenodo.19365107) and workshop materials. The [NAIF portal](../../) brings together project outputs, news, events and dashboards for continued use beyond the project period.
